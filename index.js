@@ -27,7 +27,7 @@ let options = {
     fetch("https://api.quotable.io/random")
 
   .then(response => response.json())
-  .then(data => {
+  
     .then(data => {
     quoteDisplayEl.textContent = data.content;
 
@@ -75,7 +75,7 @@ let resetFunction = function() {
   
     fetch("https://api.quotable.io/random")
   .then(response => response.json())
-  .then(data => {
+  
    .then(data => {
     quoteDisplayEl.textContent = data.content;
 
